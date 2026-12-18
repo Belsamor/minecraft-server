@@ -7,4 +7,4 @@ if [ "${EULA}" != "true" ]; then
 fi
 echo "eula=true" > /data/eula.txt
 
-exec java -Xmx1024M -Xms1024M -jar /app/server.jar "$@"
+exec java -Xms1024M -Xmx1024M -jar /app/server.jar "$@"
