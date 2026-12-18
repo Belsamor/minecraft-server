@@ -1,1 +1,21 @@
+services:
+  mc-server:
+    container_name: minecraft-server
 
+    env_file:
+      - .env
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    ports:
+      - "8888:25565"
+
+    volumes:
+      - ./data:/app/data
+
+    restart: unless-stopped
+
+volumes:
+  data:
