@@ -25,7 +25,7 @@ Docker Engine needs to be installed and running
 docker compose up -d --build
 ```
 
-The server is now up and running. You can connect to id via <Your IP>:8888
+The server is now up and running. You can connect to it via (Your IP):8888
 
 ## Usage
 
