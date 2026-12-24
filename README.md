@@ -19,6 +19,9 @@ Docker Engine needs to be installed and running
 
 1. Clone the repository
 2. Copy the 'example.env' file as '.env' and adjust it. 'EULA' must be set to 'true' for the server to be able to run
+```bash
+cp example.env .env
+```
 3. Build and start the container
 
 ```bash

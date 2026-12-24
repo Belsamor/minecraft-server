@@ -10,10 +10,10 @@ services:
       dockerfile: Dockerfile
 
     ports:
-      - "8888:25565"
+      - "${HOST_PORT}:25565"
 
     volumes:
-      - ./data:/data
+      - data:/data
 
     restart: unless-stopped
 
