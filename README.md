@@ -18,6 +18,11 @@ Docker Engine needs to be installed and running
 ## Quickstart
 
 1. Clone the repository
+
+```bash
+git clone https://github.com/Belsamor/minecraft-server.git
+```
+
 2. Copy the 'example.env' file as '.env' and adjust it. 'EULA' must be set to 'true' for the server to be able to run
 
 ```bash
